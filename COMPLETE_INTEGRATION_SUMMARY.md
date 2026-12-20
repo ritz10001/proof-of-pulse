@@ -246,7 +246,7 @@ proof-of-pulse/
 # Backend Configuration
 XRP_EVM_RPC_URL=https://rpc.testnet.xrplevm.org
 CONTRACT_ADDRESS=0xCb93B233CFF21498eefF6bD713341494aa0406f5
-ORACLE_PRIVATE_KEY=0x6b4e7ce3cd9854d4f56cccf59393719ff49ced65ea85ffd074efb2215a7e512e
+ORACLE_PRIVATE_KEY=your_oracle_private_key_here
 PINATA_JWT=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 
 # Frontend Configuration
